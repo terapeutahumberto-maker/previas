@@ -1,0 +1,94 @@
+{
+ "slug": "concept-car-itabuna",
+ "nome": "Oficina Concept Car",
+ "curto": "Oficina",
+ "curto2": "Concept Car",
+ "cidade": "Itabuna",
+ "uf": "BA",
+ "whats": "5573998240903",
+ "whats_txt": "(73) 99824-0903",
+ "endereco": "R. Campo Verde, 64, Sarinha Alcântara, Itabuna-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "conceptcar.com.br",
+ "horario": [],
+ "tema": "oficina",
+ "titulo": [
+  "Seu carro",
+  "em boas",
+  "mãos"
+ ],
+ "lead": "Oficina mecânica no bairro Sarinha Alcântara, em Itabuna. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "O que a gente",
+  "faz"
+ ],
+ "sub_servicos": "Conte o problema pelo WhatsApp e combine a visita.",
+ "servicos": [
+  [
+   "chave",
+   "Manutenção",
+   "Revisão e conserto do seu carro."
+  ],
+  [
+   "chip",
+   "Diagnóstico",
+   "Descubra o que o carro tem antes de gastar."
+  ],
+  [
+   "freio",
+   "Orçamento pelo WhatsApp",
+   "Mande a foto ou conte o problema e peça o orçamento."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no bairro Sarinha Alcântara, em Itabuna."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 5,0 no Google, com 19 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Serviço",
+  "bem feito",
+  "e explicado"
+ ],
+ "sobre": "Oficina Concept Car cuida do seu carro no bairro Sarinha Alcântara, em Itabuna. Chame no WhatsApp, conte o que está acontecendo e combine o melhor dia.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no bairro Sarinha Alcântara, em Itabuna",
+  "Nota 5,0 no Google, com 19 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no bairro Sarinha Alcântara, em Itabuna. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Fazem orçamento?",
+   "Sim, chame no WhatsApp e conte o que o carro está fazendo."
+  ]
+ ],
+ "cartao_frase": "Oficina mecânica"
+}

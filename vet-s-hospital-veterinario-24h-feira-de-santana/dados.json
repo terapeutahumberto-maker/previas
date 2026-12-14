@@ -1,0 +1,99 @@
+{
+ "slug": "vet-s-hospital-veterinario-24h-feira-de-santana",
+ "nome": "VET'S Hospital Veterinário 24h",
+ "curto": "VET'S Hospital",
+ "curto2": "Veterinário 24h",
+ "cidade": "Feira de Santana",
+ "uf": "BA",
+ "whats": "557530246666",
+ "whats_txt": "(75) 3024-6666",
+ "endereco": "Av. Getúlio Vargas, 675, Centro, Feira de Santana-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "hospitalvets.com.br",
+ "horario": [
+  [
+   "Todos os dias",
+   "24 horas"
+  ]
+ ],
+ "tema": "vet",
+ "titulo": [
+  "Cuidado de",
+  "verdade",
+  "para quem você ama"
+ ],
+ "lead": "Clínica veterinária 24 horas no Centro de Feira de Santana. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Tudo para o seu",
+  "pet"
+ ],
+ "sub_servicos": "Fale com a gente pelo WhatsApp e tire suas dúvidas.",
+ "servicos": [
+  [
+   "estetoscopio",
+   "Consultas",
+   "Cuidado com a saúde do seu cão ou gato."
+  ],
+  [
+   "pata",
+   "Cães e gatos",
+   "Atendimento para o seu pet, do filhote ao idoso."
+  ],
+  [
+   "sol",
+   "Atendimento 24 horas",
+   "Para quando o seu pet precisa, a qualquer hora."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no Centro de Feira de Santana."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,5 no Google, com 220 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Carinho",
+  "e atenção",
+  "com o seu pet"
+ ],
+ "sobre": "VET'S Hospital Veterinário 24h cuida do seu pet com atenção, no Centro de Feira de Santana. Chame no WhatsApp e combine o que precisa.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no Centro de Feira de Santana",
+  "Nota 4,5 no Google, com 220 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no Centro de Feira de Santana. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Atendem a qualquer hora?",
+   "Sim, atendimento 24 horas. Na dúvida, chame no WhatsApp."
+  ],
+  [
+   "Precisa marcar consulta?",
+   "É melhor combinar pelo WhatsApp antes de vir."
+  ]
+ ],
+ "cartao_frase": "Clínica veterinária"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "clinica-essence-vitoria-da-conquista",
+ "nome": "Clínica Essence",
+ "curto": "Clínica",
+ "curto2": "Essence",
+ "cidade": "Vitória da Conquista",
+ "uf": "BA",
+ "whats": "5577981591736",
+ "whats_txt": "(77) 98159-1736",
+ "endereco": "Medical Center, Av. Jorge Teixeira, 29, sala 608, Vitória da Conquista-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "clinicaessence.com.br",
+ "horario": [],
+ "tema": "beleza",
+ "titulo": [
+  "Cuide de",
+  "você",
+  "com quem entende"
+ ],
+ "lead": "Clínica de estética em Vitória da Conquista. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Nossos",
+  "cuidados"
+ ],
+ "sub_servicos": "Tire suas dúvidas pelo WhatsApp e marque sua avaliação.",
+ "servicos": [
+  [
+   "face",
+   "Estética facial",
+   "Cuidados com a pele do rosto."
+  ],
+  [
+   "pulso",
+   "Avaliação",
+   "Converse antes e entenda o que é melhor para você."
+  ],
+  [
+   "gota",
+   "Cuidado com a pele",
+   "Atendimento com atenção a cada detalhe."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento em Vitória da Conquista."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 5,0 no Google, com 183 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Atenção",
+  "e cuidado",
+  "em cada detalhe"
+ ],
+ "sobre": "Clínica Essence atende em Vitória da Conquista. Chame no WhatsApp e marque o seu horário.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica em Vitória da Conquista",
+  "Nota 5,0 no Google, com 183 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica em Vitória da Conquista. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Preciso de avaliação antes?",
+   "Pergunte pelo WhatsApp, que a gente te explica como funciona."
+  ]
+ ],
+ "cartao_frase": "Clínica de estética"
+}

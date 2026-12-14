@@ -1,0 +1,94 @@
+{
+ "slug": "cezar-auto-center-ilheus",
+ "nome": "Cézar Auto Center",
+ "curto": "Cézar Auto",
+ "curto2": "Center",
+ "cidade": "Ilhéus",
+ "uf": "BA",
+ "whats": "5573988707292",
+ "whats_txt": "(73) 98870-7292",
+ "endereco": "Av. Itabuna, 1195, Centro, Ilhéus-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "cezarautocenter.com.br",
+ "horario": [],
+ "tema": "oficina",
+ "titulo": [
+  "Seu carro",
+  "em boas",
+  "mãos"
+ ],
+ "lead": "Oficina mecânica no Centro de Ilhéus. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "O que a gente",
+  "faz"
+ ],
+ "sub_servicos": "Conte o problema pelo WhatsApp e combine a visita.",
+ "servicos": [
+  [
+   "chave",
+   "Manutenção",
+   "Revisão e conserto do seu carro."
+  ],
+  [
+   "chip",
+   "Diagnóstico",
+   "Descubra o que o carro tem antes de gastar."
+  ],
+  [
+   "pneu",
+   "Alinhamento e balanceamento",
+   "Carro estável e pneu durando mais."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no Centro de Ilhéus."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,5 no Google, com 67 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Serviço",
+  "bem feito",
+  "e explicado"
+ ],
+ "sobre": "Cézar Auto Center cuida do seu carro no Centro de Ilhéus. Chame no WhatsApp, conte o que está acontecendo e combine o melhor dia.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no Centro de Ilhéus",
+  "Nota 4,5 no Google, com 67 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no Centro de Ilhéus. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Fazem orçamento?",
+   "Sim, chame no WhatsApp e conte o que o carro está fazendo."
+  ]
+ ],
+ "cartao_frase": "Oficina mecânica"
+}

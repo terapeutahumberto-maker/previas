@@ -1,0 +1,94 @@
+{
+ "slug": "alinha-car-3d-itabuna",
+ "nome": "Alinha Car 3D",
+ "curto": "Alinha",
+ "curto2": "Car 3D",
+ "cidade": "Itabuna",
+ "uf": "BA",
+ "whats": "557330261825",
+ "whats_txt": "(73) 3026-1825",
+ "endereco": "Av. Juracy Magalhães, 833, Itabuna-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "alinhacar3d.com.br",
+ "horario": [],
+ "tema": "oficina",
+ "titulo": [
+  "Seu carro",
+  "em boas",
+  "mãos"
+ ],
+ "lead": "Oficina mecânica em Itabuna. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "O que a gente",
+  "faz"
+ ],
+ "sub_servicos": "Conte o problema pelo WhatsApp e combine a visita.",
+ "servicos": [
+  [
+   "chave",
+   "Manutenção",
+   "Revisão e conserto do seu carro."
+  ],
+  [
+   "chip",
+   "Diagnóstico",
+   "Descubra o que o carro tem antes de gastar."
+  ],
+  [
+   "pneu",
+   "Alinhamento e balanceamento",
+   "Carro estável e pneu durando mais."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento em Itabuna."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,6 no Google, com 26 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Serviço",
+  "bem feito",
+  "e explicado"
+ ],
+ "sobre": "Alinha Car 3D cuida do seu carro em Itabuna. Chame no WhatsApp, conte o que está acontecendo e combine o melhor dia.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica em Itabuna",
+  "Nota 4,6 no Google, com 26 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica em Itabuna. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Fazem orçamento?",
+   "Sim, chame no WhatsApp e conte o que o carro está fazendo."
+  ]
+ ],
+ "cartao_frase": "Oficina mecânica"
+}

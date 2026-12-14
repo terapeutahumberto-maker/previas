@@ -1,0 +1,94 @@
+{
+ "slug": "studio-cristal-itacare",
+ "nome": "Studio Cristal",
+ "curto": "Studio",
+ "curto2": "Cristal",
+ "cidade": "Itacaré",
+ "uf": "BA",
+ "whats": "5573999405282",
+ "whats_txt": "(73) 99940-5282",
+ "endereco": "R. Joaquim Vieira, Centro (ao lado do fórum), Itacaré-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "studiocristal.com.br",
+ "horario": [],
+ "tema": "salao",
+ "titulo": [
+  "Seu cabelo",
+  "do jeito",
+  "que você gosta"
+ ],
+ "lead": "Salão de beleza no Centro de Itacaré. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Nossos",
+  "serviços"
+ ],
+ "sub_servicos": "Escolha o serviço e marque pelo WhatsApp.",
+ "servicos": [
+  [
+   "tesoura",
+   "Cabelo",
+   "Corte, escova e cuidados para o seu cabelo."
+  ],
+  [
+   "mecha",
+   "Coloração",
+   "Cor do jeito que você quer."
+  ],
+  [
+   "coroa",
+   "Para ocasiões especiais",
+   "Penteado e preparo para o seu dia."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no Centro de Itacaré."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 5,0 no Google, com 33 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Beleza",
+  "com carinho",
+  "e capricho"
+ ],
+ "sobre": "Studio Cristal atende no Centro de Itacaré. Chame no WhatsApp e marque o seu horário.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no Centro de Itacaré",
+  "Nota 5,0 no Google, com 33 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no Centro de Itacaré. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Quais serviços vocês fazem?",
+   "Pergunte pelo WhatsApp, que a gente te manda a lista."
+  ]
+ ],
+ "cartao_frase": "Salão de beleza"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "pet-bello-itabuna",
+ "nome": "Pet Bello",
+ "curto": "Pet",
+ "curto2": "Bello",
+ "cidade": "Itabuna",
+ "uf": "BA",
+ "whats": "5573991722514",
+ "whats_txt": "(73) 99172-2514",
+ "endereco": "R. São José, 446, N. Sra. de Fátima, Itabuna-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "petbello.com.br",
+ "horario": [],
+ "tema": "vet",
+ "titulo": [
+  "Cuidado de",
+  "verdade",
+  "para quem você ama"
+ ],
+ "lead": "Pet shop no bairro N. Sra. de Fátima, em Itabuna. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Tudo para o seu",
+  "pet"
+ ],
+ "sub_servicos": "Fale com a gente pelo WhatsApp e tire suas dúvidas.",
+ "servicos": [
+  [
+   "pata",
+   "Rações e petiscos",
+   "Tudo para a alimentação do seu pet."
+  ],
+  [
+   "coracao",
+   "Acessórios",
+   "Coleiras, caminhas, brinquedos e mais."
+  ],
+  [
+   "gota",
+   "Banho e tosa",
+   "Seu pet limpinho e cheiroso."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no bairro N. Sra. de Fátima, em Itabuna."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,8 no Google, com 25 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Carinho",
+  "e atenção",
+  "com o seu pet"
+ ],
+ "sobre": "Pet Bello cuida do seu pet com atenção, no bairro N. Sra. de Fátima, em Itabuna. Chame no WhatsApp e combine o que precisa.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no bairro N. Sra. de Fátima, em Itabuna",
+  "Nota 4,8 no Google, com 25 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no bairro N. Sra. de Fátima, em Itabuna. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Como sei se tem o produto que eu quero?",
+   "Pergunte pelo WhatsApp antes de vir."
+  ]
+ ],
+ "cartao_frase": "Pet shop"
+}

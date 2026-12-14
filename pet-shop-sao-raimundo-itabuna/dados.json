@@ -1,0 +1,94 @@
+{
+ "slug": "pet-shop-sao-raimundo-itabuna",
+ "nome": "Pet Shop São Raimundo",
+ "curto": "Pet Shop",
+ "curto2": "São Raimundo",
+ "cidade": "Itabuna",
+ "uf": "BA",
+ "whats": "5573981727530",
+ "whats_txt": "(73) 98172-7530",
+ "endereco": "Av. Ilhéus, 249, Alto Maron, Itabuna-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "petshopsaoraimundo.com.br",
+ "horario": [],
+ "tema": "vet",
+ "titulo": [
+  "Cuidado de",
+  "verdade",
+  "para quem você ama"
+ ],
+ "lead": "Pet shop no bairro Alto Maron, em Itabuna. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Tudo para o seu",
+  "pet"
+ ],
+ "sub_servicos": "Fale com a gente pelo WhatsApp e tire suas dúvidas.",
+ "servicos": [
+  [
+   "pata",
+   "Rações e petiscos",
+   "Tudo para a alimentação do seu pet."
+  ],
+  [
+   "coracao",
+   "Acessórios",
+   "Coleiras, caminhas, brinquedos e mais."
+  ],
+  [
+   "moto",
+   "Peça pelo WhatsApp",
+   "Pergunte o que tem e combine com a loja."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no bairro Alto Maron, em Itabuna."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 5,0 no Google, com 38 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Carinho",
+  "e atenção",
+  "com o seu pet"
+ ],
+ "sobre": "Pet Shop São Raimundo cuida do seu pet com atenção, no bairro Alto Maron, em Itabuna. Chame no WhatsApp e combine o que precisa.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no bairro Alto Maron, em Itabuna",
+  "Nota 5,0 no Google, com 38 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no bairro Alto Maron, em Itabuna. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Como sei se tem o produto que eu quero?",
+   "Pergunte pelo WhatsApp antes de vir."
+  ]
+ ],
+ "cartao_frase": "Pet shop"
+}

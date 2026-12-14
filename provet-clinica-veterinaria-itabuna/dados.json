@@ -1,0 +1,99 @@
+{
+ "slug": "provet-clinica-veterinaria-itabuna",
+ "nome": "Provet Clínica Veterinária",
+ "curto": "Provet Clínica",
+ "curto2": "Veterinária",
+ "cidade": "Itabuna",
+ "uf": "BA",
+ "whats": "557330260820",
+ "whats_txt": "(73) 3026-0820",
+ "endereco": "Av. Cinquentenário, 1246, Centro, Itabuna-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "clinicaprovet.com.br",
+ "horario": [
+  [
+   "Todos os dias",
+   "24 horas"
+  ]
+ ],
+ "tema": "vet",
+ "titulo": [
+  "Cuidado de",
+  "verdade",
+  "para quem você ama"
+ ],
+ "lead": "Clínica veterinária 24 horas no Centro de Itabuna. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Tudo para o seu",
+  "pet"
+ ],
+ "sub_servicos": "Fale com a gente pelo WhatsApp e tire suas dúvidas.",
+ "servicos": [
+  [
+   "estetoscopio",
+   "Consultas",
+   "Cuidado com a saúde do seu cão ou gato."
+  ],
+  [
+   "pata",
+   "Cães e gatos",
+   "Atendimento para o seu pet, do filhote ao idoso."
+  ],
+  [
+   "sol",
+   "Atendimento 24 horas",
+   "Para quando o seu pet precisa, a qualquer hora."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no Centro de Itabuna."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,5 no Google, com 187 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Carinho",
+  "e atenção",
+  "com o seu pet"
+ ],
+ "sobre": "Provet Clínica Veterinária cuida do seu pet com atenção, no Centro de Itabuna. Chame no WhatsApp e combine o que precisa.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no Centro de Itabuna",
+  "Nota 4,5 no Google, com 187 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no Centro de Itabuna. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Atendem a qualquer hora?",
+   "Sim, atendimento 24 horas. Na dúvida, chame no WhatsApp."
+  ],
+  [
+   "Precisa marcar consulta?",
+   "É melhor combinar pelo WhatsApp antes de vir."
+  ]
+ ],
+ "cartao_frase": "Clínica veterinária"
+}

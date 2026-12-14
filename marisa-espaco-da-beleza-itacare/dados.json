@@ -1,0 +1,94 @@
+{
+ "slug": "marisa-espaco-da-beleza-itacare",
+ "nome": "Marisa Espaço da Beleza",
+ "curto": "Marisa Espaço",
+ "curto2": "da Beleza",
+ "cidade": "Itacaré",
+ "uf": "BA",
+ "whats": "5573999620890",
+ "whats_txt": "(73) 99962-0890",
+ "endereco": "R. Eraldo Lopes, 258, sala 5, Itacaré-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "espacomarisa.com.br",
+ "horario": [],
+ "tema": "salao",
+ "titulo": [
+  "Seu cabelo",
+  "do jeito",
+  "que você gosta"
+ ],
+ "lead": "Salão de beleza em Itacaré. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Nossos",
+  "serviços"
+ ],
+ "sub_servicos": "Escolha o serviço e marque pelo WhatsApp.",
+ "servicos": [
+  [
+   "tesoura",
+   "Cabelo",
+   "Corte, escova e cuidados para o seu cabelo."
+  ],
+  [
+   "mecha",
+   "Coloração",
+   "Cor do jeito que você quer."
+  ],
+  [
+   "coroa",
+   "Para ocasiões especiais",
+   "Penteado e preparo para o seu dia."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento em Itacaré."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,9 no Google, com 51 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Beleza",
+  "com carinho",
+  "e capricho"
+ ],
+ "sobre": "Marisa Espaço da Beleza atende em Itacaré. Chame no WhatsApp e marque o seu horário.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica em Itacaré",
+  "Nota 4,9 no Google, com 51 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica em Itacaré. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Quais serviços vocês fazem?",
+   "Pergunte pelo WhatsApp, que a gente te manda a lista."
+  ]
+ ],
+ "cartao_frase": "Salão de beleza"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "via-bellezza-ilheus",
+ "nome": "Via Bellezza",
+ "curto": "Via",
+ "curto2": "Bellezza",
+ "cidade": "Ilhéus",
+ "uf": "BA",
+ "whats": "5573981018444",
+ "whats_txt": "(73) 98101-8444",
+ "endereco": "R. Jorge Amado, 92B, Centro, Ilhéus-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "viabellezza.com.br",
+ "horario": [],
+ "tema": "salao",
+ "titulo": [
+  "Seu cabelo",
+  "do jeito",
+  "que você gosta"
+ ],
+ "lead": "Salão de beleza no Centro de Ilhéus. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Nossos",
+  "serviços"
+ ],
+ "sub_servicos": "Escolha o serviço e marque pelo WhatsApp.",
+ "servicos": [
+  [
+   "tesoura",
+   "Cabelo",
+   "Corte, escova e cuidados para o seu cabelo."
+  ],
+  [
+   "mecha",
+   "Coloração",
+   "Cor do jeito que você quer."
+  ],
+  [
+   "coroa",
+   "Para ocasiões especiais",
+   "Penteado e preparo para o seu dia."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no Centro de Ilhéus."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 5,0 no Google, com 27 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Beleza",
+  "com carinho",
+  "e capricho"
+ ],
+ "sobre": "Via Bellezza atende no Centro de Ilhéus. Chame no WhatsApp e marque o seu horário.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no Centro de Ilhéus",
+  "Nota 5,0 no Google, com 27 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no Centro de Ilhéus. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Quais serviços vocês fazem?",
+   "Pergunte pelo WhatsApp, que a gente te manda a lista."
+  ]
+ ],
+ "cartao_frase": "Salão de beleza"
+}

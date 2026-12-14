@@ -1,0 +1,94 @@
+{
+ "slug": "clinica-veterinaria-deavet-ilheus",
+ "nome": "Clínica Veterinária Deavet",
+ "curto": "Clínica",
+ "curto2": "Veterinária Deavet",
+ "cidade": "Ilhéus",
+ "uf": "BA",
+ "whats": "5573988267675",
+ "whats_txt": "(73) 98826-7675",
+ "endereco": "R. Osmundo Marques, 418, São Francisco, Ilhéus-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "clinicadeavet.com.br",
+ "horario": [],
+ "tema": "vet",
+ "titulo": [
+  "Cuidado de",
+  "verdade",
+  "para quem você ama"
+ ],
+ "lead": "Clínica veterinária no bairro São Francisco, em Ilhéus. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Tudo para o seu",
+  "pet"
+ ],
+ "sub_servicos": "Fale com a gente pelo WhatsApp e tire suas dúvidas.",
+ "servicos": [
+  [
+   "estetoscopio",
+   "Consultas",
+   "Cuidado com a saúde do seu cão ou gato."
+  ],
+  [
+   "pata",
+   "Cães e gatos",
+   "Atendimento para o seu pet, do filhote ao idoso."
+  ],
+  [
+   "chave",
+   "Tire suas dúvidas",
+   "Pergunte pelo WhatsApp antes de vir."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no bairro São Francisco, em Ilhéus."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,7 no Google, com 258 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Carinho",
+  "e atenção",
+  "com o seu pet"
+ ],
+ "sobre": "Clínica Veterinária Deavet cuida do seu pet com atenção, no bairro São Francisco, em Ilhéus. Chame no WhatsApp e combine o que precisa.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no bairro São Francisco, em Ilhéus",
+  "Nota 4,7 no Google, com 258 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no bairro São Francisco, em Ilhéus. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Precisa marcar consulta?",
+   "É melhor combinar pelo WhatsApp antes de vir."
+  ]
+ ],
+ "cartao_frase": "Clínica veterinária"
+}

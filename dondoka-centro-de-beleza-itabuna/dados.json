@@ -1,0 +1,94 @@
+{
+ "slug": "dondoka-centro-de-beleza-itabuna",
+ "nome": "Dondoka Centro de Beleza",
+ "curto": "Dondoka Centro",
+ "curto2": "de Beleza",
+ "cidade": "Itabuna",
+ "uf": "BA",
+ "whats": "557336126001",
+ "whats_txt": "(73) 3612-6001",
+ "endereco": "R. Duque de Caxias, 295, Centro, Itabuna-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "dondokacentro.com.br",
+ "horario": [],
+ "tema": "salao",
+ "titulo": [
+  "Seu cabelo",
+  "do jeito",
+  "que você gosta"
+ ],
+ "lead": "Salão de beleza no Centro de Itabuna. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Nossos",
+  "serviços"
+ ],
+ "sub_servicos": "Escolha o serviço e marque pelo WhatsApp.",
+ "servicos": [
+  [
+   "tesoura",
+   "Cabelo",
+   "Corte, escova e cuidados para o seu cabelo."
+  ],
+  [
+   "mecha",
+   "Coloração",
+   "Cor do jeito que você quer."
+  ],
+  [
+   "coroa",
+   "Para ocasiões especiais",
+   "Penteado e preparo para o seu dia."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no Centro de Itabuna."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,5 no Google, com 59 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Beleza",
+  "com carinho",
+  "e capricho"
+ ],
+ "sobre": "Dondoka Centro de Beleza atende no Centro de Itabuna. Chame no WhatsApp e marque o seu horário.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no Centro de Itabuna",
+  "Nota 4,5 no Google, com 59 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no Centro de Itabuna. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Quais serviços vocês fazem?",
+   "Pergunte pelo WhatsApp, que a gente te manda a lista."
+  ]
+ ],
+ "cartao_frase": "Salão de beleza"
+}

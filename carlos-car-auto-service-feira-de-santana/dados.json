@@ -1,0 +1,94 @@
+{
+ "slug": "carlos-car-auto-service-feira-de-santana",
+ "nome": "Carlos Car Auto Service",
+ "curto": "Carlos Car",
+ "curto2": "Auto Service",
+ "cidade": "Feira de Santana",
+ "uf": "BA",
+ "whats": "5575981546707",
+ "whats_txt": "(75) 98154-6707",
+ "endereco": "Av. Ayrton Senna, 6658, Mangabeira, Feira de Santana-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "carloscarautoservice.com.br",
+ "horario": [],
+ "tema": "oficina",
+ "titulo": [
+  "Seu carro",
+  "em boas",
+  "mãos"
+ ],
+ "lead": "Oficina mecânica no bairro Mangabeira, em Feira de Santana. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "O que a gente",
+  "faz"
+ ],
+ "sub_servicos": "Conte o problema pelo WhatsApp e combine a visita.",
+ "servicos": [
+  [
+   "chave",
+   "Manutenção",
+   "Revisão e conserto do seu carro."
+  ],
+  [
+   "chip",
+   "Diagnóstico",
+   "Descubra o que o carro tem antes de gastar."
+  ],
+  [
+   "freio",
+   "Orçamento pelo WhatsApp",
+   "Mande a foto ou conte o problema e peça o orçamento."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no bairro Mangabeira, em Feira de Santana."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,9 no Google, com 35 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Serviço",
+  "bem feito",
+  "e explicado"
+ ],
+ "sobre": "Carlos Car Auto Service cuida do seu carro no bairro Mangabeira, em Feira de Santana. Chame no WhatsApp, conte o que está acontecendo e combine o melhor dia.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no bairro Mangabeira, em Feira de Santana",
+  "Nota 4,9 no Google, com 35 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no bairro Mangabeira, em Feira de Santana. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Fazem orçamento?",
+   "Sim, chame no WhatsApp e conte o que o carro está fazendo."
+  ]
+ ],
+ "cartao_frase": "Oficina mecânica"
+}

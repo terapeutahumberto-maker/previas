@@ -1,0 +1,94 @@
+{
+ "slug": "anderson-cabeleireiro-jequie",
+ "nome": "Anderson Cabeleireiro",
+ "curto": "Anderson",
+ "curto2": "Cabeleireiro",
+ "cidade": "Jequié",
+ "uf": "BA",
+ "whats": "5573988073778",
+ "whats_txt": "(73) 98807-3778",
+ "endereco": "Av. Exupério Miranda, 333, Mandacaru, Jequié-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "andersoncabeleireiro.com.br",
+ "horario": [],
+ "tema": "salao",
+ "titulo": [
+  "Seu cabelo",
+  "do jeito",
+  "que você gosta"
+ ],
+ "lead": "Salão de beleza no bairro Mandacaru, em Jequié. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Nossos",
+  "serviços"
+ ],
+ "sub_servicos": "Escolha o serviço e marque pelo WhatsApp.",
+ "servicos": [
+  [
+   "tesoura",
+   "Cabelo",
+   "Corte, escova e cuidados para o seu cabelo."
+  ],
+  [
+   "mecha",
+   "Coloração",
+   "Cor do jeito que você quer."
+  ],
+  [
+   "coroa",
+   "Para ocasiões especiais",
+   "Penteado e preparo para o seu dia."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no bairro Mandacaru, em Jequié."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 5,0 no Google, com 676 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Beleza",
+  "com carinho",
+  "e capricho"
+ ],
+ "sobre": "Anderson Cabeleireiro atende no bairro Mandacaru, em Jequié. Chame no WhatsApp e marque o seu horário.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no bairro Mandacaru, em Jequié",
+  "Nota 5,0 no Google, com 676 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no bairro Mandacaru, em Jequié. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Quais serviços vocês fazem?",
+   "Pergunte pelo WhatsApp, que a gente te manda a lista."
+  ]
+ ],
+ "cartao_frase": "Salão de beleza"
+}

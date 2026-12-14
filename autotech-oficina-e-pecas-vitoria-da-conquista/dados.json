@@ -1,0 +1,94 @@
+{
+ "slug": "autotech-oficina-e-pecas-vitoria-da-conquista",
+ "nome": "Autotech Oficina e Peças",
+ "curto": "Autotech",
+ "curto2": "Oficina e Peças",
+ "cidade": "Vitória da Conquista",
+ "uf": "BA",
+ "whats": "5577998078007",
+ "whats_txt": "(77) 99807-8007",
+ "endereco": "Av. Dr. Jadiel Vieira Matos, 570, Campinhos, Vitória da Conquista-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "autotechpecas.com.br",
+ "horario": [],
+ "tema": "oficina",
+ "titulo": [
+  "Seu carro",
+  "em boas",
+  "mãos"
+ ],
+ "lead": "Oficina mecânica no bairro Campinhos, em Vitória da Conquista. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "O que a gente",
+  "faz"
+ ],
+ "sub_servicos": "Conte o problema pelo WhatsApp e combine a visita.",
+ "servicos": [
+  [
+   "chave",
+   "Manutenção",
+   "Revisão e conserto do seu carro."
+  ],
+  [
+   "chip",
+   "Diagnóstico",
+   "Descubra o que o carro tem antes de gastar."
+  ],
+  [
+   "freio",
+   "Orçamento pelo WhatsApp",
+   "Mande a foto ou conte o problema e peça o orçamento."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no bairro Campinhos, em Vitória da Conquista."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 4,9 no Google, com 81 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Serviço",
+  "bem feito",
+  "e explicado"
+ ],
+ "sobre": "Autotech Oficina e Peças cuida do seu carro no bairro Campinhos, em Vitória da Conquista. Chame no WhatsApp, conte o que está acontecendo e combine o melhor dia.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no bairro Campinhos, em Vitória da Conquista",
+  "Nota 4,9 no Google, com 81 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no bairro Campinhos, em Vitória da Conquista. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Fazem orçamento?",
+   "Sim, chame no WhatsApp e conte o que o carro está fazendo."
+  ]
+ ],
+ "cartao_frase": "Oficina mecânica"
+}

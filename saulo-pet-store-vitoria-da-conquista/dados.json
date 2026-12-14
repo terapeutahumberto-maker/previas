@@ -1,0 +1,94 @@
+{
+ "slug": "saulo-pet-store-vitoria-da-conquista",
+ "nome": "Saulo Pet Store",
+ "curto": "Saulo",
+ "curto2": "Pet Store",
+ "cidade": "Vitória da Conquista",
+ "uf": "BA",
+ "whats": "5577988427174",
+ "whats_txt": "(77) 98842-7174",
+ "endereco": "R. Cel. Gugé, 211, Centro, Vitória da Conquista-BA",
+ "place_id": "",
+ "lat": null,
+ "lng": null,
+ "instagram": "",
+ "cta": "Falar no WhatsApp",
+ "msg": "Olá! Vim pelo site e quero falar com vocês.",
+ "dominio": "saulopetstore.com.br",
+ "horario": [],
+ "tema": "vet",
+ "titulo": [
+  "Cuidado de",
+  "verdade",
+  "para quem você ama"
+ ],
+ "lead": "Pet shop no Centro de Vitória da Conquista. Fale com a gente pelo WhatsApp e combine o seu horário.",
+ "secao_servicos": [
+  "Tudo para o seu",
+  "pet"
+ ],
+ "sub_servicos": "Fale com a gente pelo WhatsApp e tire suas dúvidas.",
+ "servicos": [
+  [
+   "pata",
+   "Rações e petiscos",
+   "Tudo para a alimentação do seu pet."
+  ],
+  [
+   "coracao",
+   "Acessórios",
+   "Coleiras, caminhas, brinquedos e mais."
+  ],
+  [
+   "moto",
+   "Peça pelo WhatsApp",
+   "Pergunte o que tem e combine com a loja."
+  ],
+  [
+   "calendario",
+   "Fale pelo WhatsApp",
+   "Tire dúvidas e combine o que precisa direto pelo WhatsApp."
+  ],
+  [
+   "coracao",
+   "Perto de você",
+   "Atendimento no Centro de Vitória da Conquista."
+  ],
+  [
+   "check",
+   "Bem avaliado",
+   "Nota 5,0 no Google, com 132 avaliações."
+  ]
+ ],
+ "sobre_t": [
+  "Carinho",
+  "e atenção",
+  "com o seu pet"
+ ],
+ "sobre": "Saulo Pet Store cuida do seu pet com atenção, no Centro de Vitória da Conquista. Chame no WhatsApp e combine o que precisa.",
+ "pontos": [
+  "Atendimento pelo WhatsApp",
+  "Fica no Centro de Vitória da Conquista",
+  "Nota 5,0 no Google, com 132 avaliações",
+  "Como chegar pelo mapa, com um toque"
+ ],
+ "faq": [
+  [
+   "Como marco um horário?",
+   "Pelo WhatsApp: é só tocar no botão verde."
+  ],
+  [
+   "Onde fica?",
+   "Fica no Centro de Vitória da Conquista. Toque em \"Como chegar\" para abrir o mapa."
+  ],
+  [
+   "Qual o horário de funcionamento?",
+   "Confirme pelo WhatsApp antes de vir."
+  ],
+  [
+   "Como sei se tem o produto que eu quero?",
+   "Pergunte pelo WhatsApp antes de vir."
+  ]
+ ],
+ "cartao_frase": "Pet shop"
+}

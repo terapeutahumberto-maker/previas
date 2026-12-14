@@ -24,8 +24,8 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;let
 h2{font-size:clamp(2.1rem,6vw,4rem)}
 h2 em,h1 em{font-style:italic;font-weight:500;color:var(--ac)}
 .demo{position:relative;z-index:60;background:#000;color:#ddd;font-size:12.5px;text-align:center;padding:7px 14px;line-height:1.4}
-.top{position:fixed;left:0;right:0;top:32px;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,4vw,48px);transition:background .35s,top .35s,box-shadow .35s}
-.top.solid{top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.top{position:fixed;left:0;right:0;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,4vw,48px);transition:background .35s,box-shadow .35s}
+.top.solid{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
 .marca{font-family:Fraunces,Georgia,serif;font-size:clamp(1.05rem,2.4vw,1.35rem);font-weight:600;text-decoration:none;max-width:62vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top nav{display:flex;gap:22px;font-size:14px}
 .top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1;color:var(--ac)}
@@ -144,7 +144,7 @@ footer b{opacity:1}
 </style>
 </head>
 <body class="nojs">
-<div class="demo">Prévia de demonstração feita pela Vetor Nexo para Amor de Bicho. Ainda não é o site oficial.</div>
+<div class="demo" id="demo">Prévia de demonstração feita pela Vetor Nexo para Amor de Bicho. Ainda não é o site oficial.</div>
 <header class="top" id="topo">
   <a class="marca" href="#">Amor de Bicho</a>
   <nav><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
@@ -237,7 +237,7 @@ footer b{opacity:1}
 (function(){
   document.body.classList.remove('nojs');
   var reduz = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var topo = document.getElementById('topo');
+  var topo = document.getElementById('topo'), demo = document.getElementById('demo');
   var mst = document.getElementById('mst'), sec = document.getElementById('momento');
   var imgs = mst ? mst.querySelectorAll('.m-img') : [], txts = mst ? mst.querySelectorAll('.m-txt') : [], dots = mst ? mst.querySelectorAll('.m-dots i') : [];
   var par = document.getElementById('par');
@@ -245,7 +245,7 @@ footer b{opacity:1}
   var atual = -1;
   function quadro(){
     var y = window.scrollY || window.pageYOffset, vh = window.innerHeight;
-    if (topo) topo.classList.toggle('solid', y > 60);
+    if (topo){ topo.classList.toggle('solid', y > 60); var dh = demo ? demo.offsetHeight : 0; topo.style.top = Math.max(0, dh - y) + 'px'; }
     if (sec && imgs.length){
       var r = sec.getBoundingClientRect(), total = sec.offsetHeight - vh;
       var p = Math.min(1, Math.max(0, -r.top / (total || 1)));
